@@ -1,0 +1,21 @@
+# Simulation artifacts
+*.vcd
+*.fst
+*.vvp
+*.out
+*.log
+*.wlf
+*.wdb
+
+# Tool/editor artifacts
+.DS_Store
+.vscode/
+.idea/
+.dvt/
+*.jou
+*.pb
+*.str
+
+# Temporary files
+*~
+*.tmp
